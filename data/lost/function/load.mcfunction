@@ -1,4 +1,5 @@
 tellraw @a {"text": "UHC by lost", "color": "#0B9E1B"}
+gamerule sendCommandFeedback true
 scoreboard objectives add HP health
 scoreboard objectives add cfg dummy
 scoreboard objectives add dead deathCount
@@ -39,3 +40,5 @@ tellraw @a {"text": "Host/Admin should type /function lost:team so all players c
 tellraw @a {"text": "CAUTION!", "color": "red","bold": true}
 tellraw @a {"text": "1) Game starts immediately after Start game","color": "red"}
 tellraw @a {"text": "2) Everyone should choose to be in one of the teams because everyone without a team will be tp'd to the same place", "color": "red"}
+
+gamerule sendCommandFeedback true
