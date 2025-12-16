@@ -46,5 +46,3 @@ tellraw @a {"text": "CAUTION!", "color": "red","bold": true}
 tellraw @a {"text": ""}
 tellraw @a {"text": "1) Game starts immediately after Start game","color": "red"}
 tellraw @a {"text": "2) Everyone should choose a team because everyone without a team will be tp'd to the same place", "color": "red"}
-
-gamerule sendCommandFeedback true
