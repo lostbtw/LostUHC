@@ -1,5 +1,6 @@
-tellraw @a {"text": "UHC by lost", "color": "#0B9E1B"}
-gamerule sendCommandFeedback true
+tellraw @a {"text": ""}
+tellraw @a {"text": "Loaded UHC by lost", "color": "#0B9E1B"}
+gamerule sendCommandFeedback false
 scoreboard objectives add HP health
 scoreboard objectives add cfg dummy
 scoreboard objectives add gameEnded dummy
@@ -36,10 +37,14 @@ team modify blue color blue
 team add gray
 team modify gray color gray
 
-tellraw @a {"text": "INSTRUCTION", "color": "red","bold": true}
-tellraw @a {"text": "Host/Admin should type /function lost:team so all players can choose teams. After everyone is ready admin should type /function lost:options and choose to show/hide HP and Game Type", "color": "#BFB7B7"}
+tellraw @a {"text": ""}
+tellraw @a {"text": "INSTRUCTION", "color": "gold","bold": true}
+tellraw @a {"text": ""}
+tellraw @a {"text": "Host/Admin should type /function lost:options and choose the options, then click the 'Ask for teams' button and let everyone choose a team", "color": "white"}
+tellraw @a {"text": ""}
 tellraw @a {"text": "CAUTION!", "color": "red","bold": true}
+tellraw @a {"text": ""}
 tellraw @a {"text": "1) Game starts immediately after Start game","color": "red"}
-tellraw @a {"text": "2) Everyone should choose to be in one of the teams because everyone without a team will be tp'd to the same place", "color": "red"}
+tellraw @a {"text": "2) Everyone should choose a team because everyone without a team will be tp'd to the same place", "color": "red"}
 
 gamerule sendCommandFeedback true

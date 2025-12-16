@@ -1,5 +1,4 @@
 scoreboard players set #gameEnded cfg 0
-gamerule sendCommandFeedback false
 scoreboard players reset @a dead
 gamemode survival @a
 
