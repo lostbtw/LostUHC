@@ -14,5 +14,5 @@ execute as @a[scores={joinTeam=8}] run team join gray @s
 scoreboard players reset @a[scores={joinTeam=1..}] joinTeam
 scoreboard players enable @a[scores={joinTeam=1..}] joinTeam
 
-execute as @a[nbt={Dimension:"minecraft:the_nether"}] in minecraft:overworld run spreadplayers 0 0 0 100 false @s
-execute as @a[nbt={Dimension:"minecraft:the_end"}] in minecraft:overworld run spreadplayers 0 0 0 100 false @s
+$execute as @a[nbt={Dimension:"minecraft:the_nether"}] in minecraft:overworld run spreadplayers $(borderCenterX) $(borderCenterZ) 0 100 false @s
+$execute as @a[nbt={Dimension:"minecraft:the_end"}] in minecraft:overworld run spreadplayers $(borderCenterX) $(borderCenterZ) 0 100 false @s
