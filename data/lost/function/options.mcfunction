@@ -15,6 +15,11 @@ tellraw @s {"text": "No",  "color": "red","clickEvent": {"action": "run_command"
 
 tellraw @s {"text": ""}
 
+tellraw @s {"text": "World Spawn (0, 0)", "color": "#D0D0D0","clickEvent": {"action": "run_command","value": "/function lost:border/set_border_center_0"}}
+tellraw @s {"text": "My Position", "color": "#909090","clickEvent": {"action": "run_command","value": "/function lost:border/set_border_center_player"}}
+
+tellraw @s {"text": ""}
+
 tellraw @s {"text": "Border Size", "color": "gold", "bold": true}
 tellraw @s {"text": "1000 blocks",  "color": "#D0D0D0","clickEvent": {"action": "run_command","value": "/data modify storage lost:args borderSize set value 1000"}}
 tellraw @s {"text": "2000 blocks",  "color": "#909090","clickEvent": {"action": "run_command","value": "/data modify storage lost:args borderSize set value 2000"}}
@@ -37,3 +42,5 @@ tellraw @s {"text": "Ask for teams", "color": "yellow","clickEvent": {"action": 
 tellraw @s {"text": ""}
 
 tellraw @s {"text": "Start Game", "color": "green","bold": true, "clickEvent": {"action": "run_command","value": "/function lost:setup"}}
+
+tellraw @s {"text": ""}

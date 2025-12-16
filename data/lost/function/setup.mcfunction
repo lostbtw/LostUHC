@@ -1,3 +1,6 @@
+execute unless data storage lost:args borderCenterX run data modify storage lost:args borderCenterX set value 0
+execute unless data storage lost:args borderCenterZ run data modify storage lost:args borderCenterZ set value 0
+
 execute store result score #border cfg run data get storage lost:args borderSize
 execute store result score #game cfg run data get storage lost:args gameTime
 
