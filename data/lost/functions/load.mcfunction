@@ -1,4 +1,4 @@
-tellraw @a {"text": "Battle Royale by lost", "color": "#0B9E1B"}
+tellraw @a {"text": "UHC by lost", "color": "#0B9E1B"}
 scoreboard objectives add HP health 
 worldborder damage amount 0.1
 scoreboard objectives add dead deathCount
