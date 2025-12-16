@@ -14,6 +14,9 @@ clear @a
 $worldborder center $(borderCenterX) $(borderCenterZ)
 $worldborder set $(borderSize)
 $spreadplayers $(borderCenterX) $(borderCenterZ) 20 $(spreadRadius) true @a
+effect give @a resistance 15 4
+effect give @a saturation 15 4
+effect give @a regeneration 15 4
 $worldborder set 10 $(gameTime)
 tellraw @a {"text": "Game started","color": "red","bold": true}
 
