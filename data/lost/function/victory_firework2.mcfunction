@@ -1,0 +1,2 @@
+execute as @a[gamemode=spectator,tag=winner] at @s run summon firework_rocket ~ ~1 ~ {LifeTime:20,FireworksItem:{id:"firework_rocket",components:{"minecraft:fireworks":{explosions:[{shape:"star",colors:[I;16776960,65535,16711935]}]}}}}
+schedule function lost:victory_firework3 40t

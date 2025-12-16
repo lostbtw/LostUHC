@@ -1,0 +1,2 @@
+execute as @a[gamemode=spectator,tag=winner] at @s run summon firework_rocket ~ ~1 ~ {LifeTime:20,FireworksItem:{id:"firework_rocket",components:{"minecraft:fireworks":{explosions:[{shape:"burst",colors:[I;65280,255,16711680]}]}}}}
+tag @a remove winner
