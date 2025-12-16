@@ -1,4 +1,4 @@
-tellraw @a {"text": "Choose your team", "color": "#BFB7B7"}
+tellraw @a {"text": "Choose your team", "color": "white", "bold": true}
 tellraw @a [{"text": "Red","color": "red","clickEvent": {"action": "run_command","value": "/trigger joinTeam set 1"}}]
 tellraw @a [{"text": "Purple","color": "light_purple","clickEvent": {"action": "run_command","value": "/trigger joinTeam set 2"}}]
 tellraw @a [{"text": "Blue","color": "blue","clickEvent": {"action": "run_command","value": "/trigger joinTeam set 3"}}]
