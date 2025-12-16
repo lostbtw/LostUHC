@@ -9,7 +9,8 @@ schedule clear lost:notifications/60m
 schedule clear lost:notifications/90m
 
 # Apply world setup
-# TO BE CHANGED : ADD OPTION FOR TEAMS OR SOLOS 
+# TO DO : 1) ADD OPTION FOR TEAMS OR SOLOS 2) option to change the world center
+
 $worldborder set $(borderSize)
 $spreadplayers 0 0 20 $(spreadRadius) true @a
 $worldborder set 10 $(gameTime)

@@ -40,7 +40,7 @@ team modify gray color gray
 tellraw @a {"text": ""}
 tellraw @a {"text": "INSTRUCTION", "color": "gold","bold": true}
 tellraw @a {"text": ""}
-tellraw @a {"text": "Host/Admin should type /function lost:options and choose the options, then click the 'Ask for teams' button and let everyone choose a team", "color": "white"}
+tellraw @a [{"text": "Host/Admin should type ","color": "white"},{"text": "/function lost:options","color": "gold"},{"text": " and choose the options, then click the ","color": "white"},{"text": "'Ask for teams'","color": "gold"},{"text": " button and let everyone choose a team","color": "white"}]
 tellraw @a {"text": ""}
 tellraw @a {"text": "CAUTION!", "color": "red","bold": true}
 tellraw @a {"text": ""}
