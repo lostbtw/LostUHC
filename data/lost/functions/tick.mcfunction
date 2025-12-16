@@ -1,0 +1,1 @@
+gamemode spectator @a[scores={dead=1}]

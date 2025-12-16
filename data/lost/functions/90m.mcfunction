@@ -1,0 +1,1 @@
+tellraw @a {"text": "90 minutes remaining","color": "red","bold": true}
