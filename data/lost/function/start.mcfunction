@@ -8,6 +8,8 @@ schedule clear lost:notifications/30m
 schedule clear lost:notifications/60m
 schedule clear lost:notifications/90m
 
+clear @a
+
 # TO DO : 1) ADD OPTION FOR TEAMS OR SOLOS
 $worldborder center $(borderCenterX) $(borderCenterZ)
 $worldborder set $(borderSize)
