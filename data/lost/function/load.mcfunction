@@ -2,6 +2,7 @@ tellraw @a {"text": "UHC by lost", "color": "#0B9E1B"}
 scoreboard objectives add HP health
 scoreboard objectives add cfg dummy
 scoreboard objectives add dead deathCount
+scoreboard objectives add joinTeam trigger
 
 scoreboard players reset @a dead
 

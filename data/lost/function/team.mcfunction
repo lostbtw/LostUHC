@@ -1,9 +1,10 @@
 tellraw @a {"text": "Choose your team", "color": "#BFB7B7"}
-tellraw @a {"text": "red", "color": "red","clickEvent": {"action": "run_command","value": "/team join red"}}
-tellraw @a {"text": "purple", "color": "light_purple","clickEvent": {"action": "run_command","value": "/team join purple"}} 
-tellraw @a {"text": "blue", "color": "blue","clickEvent": {"action": "run_command","value": "/team join blue"}}
-tellraw @a {"text": "black", "color": "black","clickEvent": {"action": "run_command","value": "/team join black"}}
-tellraw @a {"text": "aqua", "color": "aqua","clickEvent": {"action": "run_command","value": "/team join aqua"}}
-tellraw @a {"text": "gold", "color": "gold","clickEvent": {"action": "run_command","value": "/team join gold"}}
-tellraw @a {"text": "green", "color": "green","clickEvent": {"action": "run_command","value": "/team join green"}}
-tellraw @a {"text": "gray", "color": "gray","clickEvent": {"action": "run_command","value": "/team join gray"}}
+tellraw @a [{"text": "Red","color": "red","clickEvent": {"action": "run_command","value": "/trigger joinTeam set 1"}}]
+tellraw @a [{"text": "Purple","color": "light_purple","clickEvent": {"action": "run_command","value": "/trigger joinTeam set 2"}}]
+tellraw @a [{"text": "Blue","color": "blue","clickEvent": {"action": "run_command","value": "/trigger joinTeam set 3"}}]
+tellraw @a [{"text": "Black","color": "black","clickEvent": {"action": "run_command","value": "/trigger joinTeam set 4"}}]
+tellraw @a [{"text": "Aqua","color": "aqua","clickEvent": {"action": "run_command","value": "/trigger joinTeam set 5"}}]
+tellraw @a [{"text": "Gold","color": "gold","clickEvent": {"action": "run_command","value": "/trigger joinTeam set 6"}}]
+tellraw @a [{"text": "Green","color": "green","clickEvent": {"action": "run_command","value": "/trigger joinTeam set 7"}}]
+tellraw @a [{"text": "Gray","color": "gray","clickEvent": {"action": "run_command","value": "/trigger joinTeam set 8"}}]
+scoreboard players enable @a joinTeam

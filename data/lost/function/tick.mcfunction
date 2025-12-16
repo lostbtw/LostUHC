@@ -1,1 +1,12 @@
 gamemode spectator @a[scores={dead=1..}]
+
+execute as @a[scores={joinTeam=1}] run team join red @s
+execute as @a[scores={joinTeam=2}] run team join purple @s
+execute as @a[scores={joinTeam=3}] run team join blue @s
+execute as @a[scores={joinTeam=4}] run team join black @s
+execute as @a[scores={joinTeam=5}] run team join aqua @s
+execute as @a[scores={joinTeam=6}] run team join gold @s
+execute as @a[scores={joinTeam=7}] run team join green @s
+execute as @a[scores={joinTeam=8}] run team join gray @s
+scoreboard players reset @a[scores={joinTeam=1..}] joinTeam
+scoreboard players enable @a[scores={joinTeam=1..}] joinTeam
