@@ -7,4 +7,3 @@ execute as @a[gamemode=survival] at @s run summon firework_rocket ~ ~1 ~ {LifeTi
 execute as @a[gamemode=survival] run schedule function lost:victory_firework2 40t
 gamemode spectator @a[gamemode=survival]
 execute if entity @a[scores={dead=1..}] unless score #gameEnded cfg matches 1 store result score #alive cfg if entity @a[gamemode=spectator]
-function lost:reset_deaths

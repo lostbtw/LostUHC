@@ -1,0 +1,1 @@
+$execute as @a[nbt={Dimension:"minecraft:the_end"}] in minecraft:overworld run spreadplayers $(borderCenterX) $(borderCenterZ) 0 100 false @s
