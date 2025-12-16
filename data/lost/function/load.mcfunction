@@ -1,7 +1,8 @@
 tellraw @a {"text": "UHC by lost", "color": "#0B9E1B"}
 scoreboard objectives add HP health
-worldborder damage amount 0.1
+scoreboard objectives add cfg dummy
 scoreboard objectives add dead deathCount
+
 scoreboard players reset @a dead
 
 scoreboard players set #c50 cfg 50
@@ -11,6 +12,7 @@ scoreboard players set #c1800 cfg 1800
 scoreboard players set #c3600 cfg 3600
 scoreboard players set #c5400 cfg 5400
 
+worldborder damage amount 0.1
 gamerule sendCommandFeedback false
 gamerule doImmediateRespawn true
 team add aqua

@@ -1,11 +1,9 @@
-execute store result score #border cfg run data get storage lost:args borderSize 1
-execute store result score #game   cfg run data get storage lost:args gameTime 1
+execute store result score #border cfg run data get storage lost:args borderSize
+execute store result score #game cfg run data get storage lost:args gameTime
 
-# spreadRadius = borderSize/2 - 50
 execute store result score #radius cfg run data get storage lost:args borderSize 0.5
 scoreboard players operation #radius cfg -= #c50 cfg
 
-# Derive reminder offsets: tX = max(gameTime - X, 0)
 scoreboard players operation #t10 cfg = #game cfg
 scoreboard players operation #t10 cfg -= #c600 cfg
 execute unless score #t10 cfg matches 0.. run scoreboard players set #t10 cfg 0
@@ -26,11 +24,11 @@ scoreboard players operation #t90 cfg = #game cfg
 scoreboard players operation #t90 cfg -= #c5400 cfg
 execute unless score #t90 cfg matches 0.. run scoreboard players set #t90 cfg 0
 
-execute store result storage lost:args spreadRadius int 1 run scoreboard players get #radius cfg
-execute store result storage lost:args t10          int 1 run scoreboard players get #t10 cfg
-execute store result storage lost:args t20          int 1 run scoreboard players get #t20 cfg
-execute store result storage lost:args t30          int 1 run scoreboard players get #t30 cfg
-execute store result storage lost:args t60          int 1 run scoreboard players get #t60 cfg
-execute store result storage lost:args t90          int 1 run scoreboard players get #t90 cfg
+execute store result storage lost:args spreadRadius int 1.0 run scoreboard players get #radius cfg
+execute store result storage lost:args t10 int 1.0 run scoreboard players get #t10 cfg
+execute store result storage lost:args t20 int 1.0 run scoreboard players get #t20 cfg
+execute store result storage lost:args t30 int 1.0 run scoreboard players get #t30 cfg
+execute store result storage lost:args t60 int 1.0 run scoreboard players get #t60 cfg
+execute store result storage lost:args t90 int 1.0 run scoreboard players get #t90 cfg
 
 function lost:start with storage lost:args
