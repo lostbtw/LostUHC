@@ -1,7 +1,7 @@
 gamemode spectator @a[scores={dead=1..}]
 
-execute if entity @a[scores={dead=1..}] store result score #alive cfg if entity @a[gamemode=survival]
-execute if score #alive cfg matches 1 run function lost:victory
+execute if entity @a[scores={dead=1..}] unless score #gameEnded cfg matches 1 store result score #alive cfg if entity @a[gamemode=survival]
+execute if score #alive cfg matches 1 unless score #gameEnded cfg matches 1 run function lost:victory
 
 execute as @a[scores={joinTeam=1}] run team join red @s
 execute as @a[scores={joinTeam=2}] run team join purple @s

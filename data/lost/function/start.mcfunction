@@ -1,4 +1,4 @@
-# # Clears any prior schedules
+scoreboard players set #gameEnded cfg 0
 gamerule sendCommandFeedback false
 scoreboard players reset @a dead
 gamemode survival @a
@@ -22,3 +22,4 @@ $execute if score #t20 cfg matches 1.. run schedule function lost:notifications/
 $execute if score #t30 cfg matches 1.. run schedule function lost:notifications/30m $(t30)s
 $execute if score #t60 cfg matches 1.. run schedule function lost:notifications/60m $(t60)s
 $execute if score #t90 cfg matches 1.. run schedule function lost:notifications/90m $(t90)s
+execute store result score #alive cfg if entity @a[gamemode=survival]

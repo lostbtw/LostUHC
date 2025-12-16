@@ -1,7 +1,7 @@
 execute store result score #border cfg run data get storage lost:args borderSize
 execute store result score #game cfg run data get storage lost:args gameTime
 
-execute store result score #radius cfg run data get storage lost:args borderSize 0.75
+execute store result score #radius cfg run data get storage lost:args borderSize 0.5
 scoreboard players operation #radius cfg -= #c50 cfg
 
 scoreboard players operation #t10 cfg = #game cfg
