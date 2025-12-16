@@ -1,0 +1,3 @@
+scoreboard objectives setdisplay below_name
+scoreboard objectives setdisplay sidebar
+scoreboard objectives setdisplay list

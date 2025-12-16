@@ -1,6 +1,8 @@
 tellraw @s {"text": "Show HP", "color": "#BFB7B7"}
-tellraw @s {"text": "Yes", "color": "green","clickEvent": {"action": "run_command","value": "/scoreboard objectives setdisplay belowName HP"}}
-tellraw @s {"text": "No",  "color": "red","clickEvent": {"action": "run_command","value": "/scoreboard objectives setdisplay belowName"}}
+tellraw @s {"text": "SideBar", "color": "green","clickEvent": {"action": "run_command","value": "/function lost:hp_display/show_hp_sidebar"}}
+tellraw @s {"text": "List", "color": "green","clickEvent": {"action": "run_command","value": "/function lost:hp_display/show_hp_list"}}
+tellraw @s {"text": "Below Name", "color": "green","clickEvent": {"action": "run_command","value": "/function lost:hp_display/show_hp_below_name"}}
+tellraw @s {"text": "No",  "color": "red","clickEvent": {"action": "run_command","value": "/function lost:hp_display/hide_hp"}}
 
 tellraw @s {"text": "Border Size", "color": "#BFB7B7"}
 tellraw @s {"text": "1000",  "color": "green","clickEvent": {"action": "run_command","value": "/data modify storage lost:args borderSize set value 1000"}}

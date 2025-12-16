@@ -1,0 +1,4 @@
+scoreboard objectives setdisplay below_name
+scoreboard objectives setdisplay sidebar
+scoreboard objectives setdisplay list
+scoreboard objectives setdisplay list HP

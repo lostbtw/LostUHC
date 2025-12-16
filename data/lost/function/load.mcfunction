@@ -13,8 +13,9 @@ scoreboard players set #c3600 cfg 3600
 scoreboard players set #c5400 cfg 5400
 
 worldborder damage amount 0.1
-gamerule sendCommandFeedback false
+
 gamerule doImmediateRespawn true
+
 team add aqua
 team modify aqua color aqua
 team add black
@@ -31,8 +32,9 @@ team add blue
 team modify blue color blue
 team add gray
 team modify gray color gray
+
 tellraw @a {"text": "INSTRUCTION", "color": "red","bold": true}
 tellraw @a {"text": "Host/Admin should type /function lost:team so all players can choose teams. After everyone is ready admin should type /function lost:options and choose to show/hide HP and Game Type", "color": "#BFB7B7"}
 tellraw @a {"text": "CAUTION!", "color": "red","bold": true}
-tellraw @a {"text": "1)Game starts immediately after clicking game type","color": "red"}
-tellraw @a {"text": "2)Everyone should choose to be in one of the teams because everyone without a team will be tp'd to the same place", "color": "red"}
+tellraw @a {"text": "1) Game starts immediately after Start game","color": "red"}
+tellraw @a {"text": "2) Everyone should choose to be in one of the teams because everyone without a team will be tp'd to the same place", "color": "red"}
