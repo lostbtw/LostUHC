@@ -101,4 +101,4 @@ After the host runs `/function lost:team`, click your team color in chat:
 
 ---
 
-**Created by lost** | Pack Format 48 | Minecraft 1.21 - 1.21.10
+**Created by lost** | Minecraft 1.21 - 1.21.8
