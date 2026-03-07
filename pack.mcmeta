@@ -1,6 +1,28 @@
 {
-    "pack": {
-        "pack_format": 48,
-        "description": "Battle Royale pack by lost"
+  "pack": {
+    "pack_format": 48,
+    "description": "Battle Royale pack by lost",
+    "supported_formats": {
+      "min_inclusive": 48,
+      "max_inclusive": 81
     }
+  },
+  "overlays": {
+    "entries": [
+      {
+        "formats": {
+          "min_inclusive": 61,
+          "max_inclusive": 70
+        },
+        "directory": "overlay_1_21_4"
+      },
+      {
+        "formats": {
+          "min_inclusive": 71,
+          "max_inclusive": 81
+        },
+        "directory": "overlay_1_21_5-9"
+      }
+    ]
+  }
 }
