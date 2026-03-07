@@ -2,6 +2,10 @@
 
 A Minecraft datapack for playing Ultra Hardcore (UHC) with friends.
 
+## Download
+
+- [Latest release](https://github.com/lostbtw/LostUHC/releases/latest)
+
 ## Features
 
 - **Team Selection:** 8 color-coded teams (Red, Purple, Blue, Black, Aqua, Gold, Green, Gray)
